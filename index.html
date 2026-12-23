@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digitising old club newsletters and blacking out private phone numbers</title>
+<meta name="description" content="How a sports club volunteer converted newsletter pages to images, ran OCR on scans, and redacted personal details before publishing.">
+<meta name="robots" content="index, follow">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f7;color:#222;font:17px/1.65 Georgia,'Times New Roman',serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px;background:#fff}
+h1{font-family:Helvetica,Arial,sans-serif;font-size:2rem;line-height:1.25;margin:0 0 1.2em}
+h2{font-family:Helvetica,Arial,sans-serif;font-size:1.3rem;margin:1.8em 0 .5em}
+p{margin:0 0 1.1em}
+ol,ul{margin:0 0 1.1em;padding-left:1.4em}
+li{margin:.25em 0}
+a{color:#9b2335;text-decoration:underline}
+@media (max-width:480px){body{font-size:16px}h1{font-size:1.6rem}main{padding:24px 16px 48px}}
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Digitising old club newsletters and blacking out private phone numbers</h1>
+<p>Our running club has printed a newsletter since 1988. Last spring the committee decided to put the archive on the club website. A former secretary had kept paper copies of almost every issue, and we scanned them at the library.</p>
+<h2>Scans that could not be searched</h2>
+<p>The scanned issues were image-only PDFs. You could read them, but you could not search for a runner&#x27;s name or a race result. I ran them through <a href="https://smithypdf.com/ocr-pdf/">an OCR tool for PDFs</a> to add a text layer. Older issues printed on a dot matrix printer had more mistakes, but the later ones came out well. I spot-checked a few pages by searching for names I knew were there.</p>
+<h2>Removing private details</h2>
+<p>Older newsletters listed members&#x27; home phone numbers and sometimes addresses, which was normal at the time. Before publishing, those had to go. I used <a href="https://smithypdf.com/redact-pdf/">a PDF redaction tool</a> to black out the phone numbers and addresses on each page. I then checked the redacted pages by trying to select or search for a number, to make sure it was really removed and not just covered.</p>
+<h2>Preview images for the website</h2>
+<p>The website shows a cover thumbnail for each issue. I converted the first page of each PDF to an image with <a href="https://smithypdf.com/pdf-to-jpg/">a PDF to JPG converter</a>. I chose a medium size so the thumbnails loaded quickly on phones.</p>
+<h2>Learning from newspaper archives</h2>
+<p>The Library of Congress runs the <a href="https://www.loc.gov/programs/national-digital-newspaper-program/about-this-program/">National Digital Newspaper Program</a>, which digitises historic newspapers and makes them searchable. Reading about it gave me a better sense of why OCR quality and careful metadata matter.</p>
+<h2>Our process</h2>
+<ul><li>Scan at a consistent resolution, ideally 300 dpi for text.</li><li>Run OCR and spot-check by searching for known words.</li><li>Redact personal details and verify they cannot be selected or searched.</li><li>Create cover images for the website from the first page.</li><li>Keep the unredacted master copies private.</li></ul>
+<p>We have published twelve years of issues so far. Members enjoy finding their old race times, and the committee is glad the phone numbers never went online.</p>
+<h2>Naming and organising issues</h2>
+<p>We named each file by year and issue number, such as 1994-03.pdf, so the archive sorts correctly on the website. Where an issue had no date printed, we estimated it from the race results inside and noted that in the file description.</p>
+<p>Some issues had staples that left shadows on the scans. Those pages were still readable, so we kept them as they were rather than trying to clean every mark. The aim was a usable archive, not a perfect reproduction.</p>
+<p>Volunteers split the work: one person scanned, one ran OCR and checked it, and one handled redaction. Having a second person check the redacted pages caught two phone numbers that the first pass missed.</p>
+</article>
+</main>
+</body>
+</html>
